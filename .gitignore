@@ -1,0 +1,6 @@
+# makepkg artifacts
+*.pkg.tar.*
+*.src.tar.*
+src/
+pkg/
+aic8800d80/
